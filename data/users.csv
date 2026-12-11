@@ -1,0 +1,11 @@
+id,studentId,name,phone,email
+1,20240001,김민수,010-1234-5678,minsu@example.com
+2,20240002,이서연,010-2345-6789,seoyeon@example.com
+3,20240003,박지훈,010-3456-7890,jihoon@example.com
+4,20230015,최유진,010-4567-8901,yujin.choi@example.com
+5,20230027,정하늘,010-5678-9012,
+6,20220104,강도윤,010-6789-0123,doyun.kang@example.com
+7,20220211,윤지아,010-7890-1234,jia.yoon@example.com
+8,20250033,임재원,010-8901-2345,
+9,20250048,한소희,010-9012-3456,sohee.han@example.com
+10,20210399,오승현,010-1357-2468,seunghyun.oh@example.com

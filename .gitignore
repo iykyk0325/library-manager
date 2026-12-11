@@ -1,0 +1,18 @@
+# 컴파일 결과
+out/
+test-out/
+
+# JUnit 실행용 jar (README의 안내대로 각자 내려받기)
+lib/
+
+# IntelliJ 개인 설정
+.idea/workspace.xml
+.idea/shelf/
+.idea/vcs.xml
+
+# 코드 포맷터 설정 (실행 · 채점에 필요 없음)
+naver-intellij-formatter.xml
+.idea/codeStyles/
+
+# macOS
+.DS_Store
