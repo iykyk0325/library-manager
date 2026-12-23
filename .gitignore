@@ -1,0 +1,18 @@
+# Build output
+out/
+test-out/
+
+# Dependencies
+lib/
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/shelf/
+.idea/vcs.xml
+
+# Code formatting
+naver-intellij-formatter.xml
+.idea/codeStyles/
+
+# macOS
+.DS_Store
